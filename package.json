@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@ferroxlabs/tvcontrol": "^2.5.3"
+  }
+}
